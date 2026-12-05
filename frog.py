@@ -1,5 +1,3 @@
-"""Desenează broscuța Flappy Frog ca SVG, direct din Python (culorile din schiță)."""
-
 PINK, LIGHT, BLUE, GREEN, DARK = "#FF8FA3", "#FFE4F8", "#CDE8E7", "#6BD767", "#3F1515"
 S = f'stroke="{DARK}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"'
 
@@ -15,7 +13,7 @@ def _eye(cx, cy, dx, dy, mood, petting):
            f'<ellipse cx="{cx}" cy="{cy}" rx="15" ry="22" fill="{DARK}" {S}/>'
            f'<ellipse cx="{cx-4}" cy="{cy-8}" rx="4" ry="7" fill="white"/>'
            f'<circle cx="{cx+5}" cy="{cy+8}" r="2.5" fill="white"/></g>')
-    if mood == "sassy":  # pleoapă pe jumătate lăsată
+    if mood == "sassy": 
         eye += f'<path d="M{cx-20} {cy-6} L{cx+20} {cy-12}" {S} fill="none"/>'
     return eye
 

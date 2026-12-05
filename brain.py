@@ -1,5 +1,3 @@
-"""Flappy Frog AI - Groq."""
-
 import os
 import json
 import random
@@ -420,7 +418,7 @@ async def generate_with_retry(messages):
                     str(error)
                 )
 
-                # Erori temporare ale serverului.
+                # Erori temporare ale serverului
 
                 if code in (500, 502, 503, 504):
 
@@ -439,7 +437,7 @@ async def generate_with_retry(messages):
 
                     break
 
-                # Limita de utilizare a fost atinsa.
+                # Limita de utilizare a fost atinsa
 
                 elif code == 429:
 
@@ -450,7 +448,7 @@ async def generate_with_retry(messages):
 
                     break
 
-                # Model inexistent sau incompatibil.
+                # Model inexistent sau incompatibil
 
                 elif code in (400, 404):
 
@@ -461,19 +459,19 @@ async def generate_with_retry(messages):
 
                     break
 
-                # Cheie API incorecta.
+                # Cheie API incorecta
 
                 elif code == 401:
 
                     raise
 
-                # Acces restrictionat pentru model.
+                # Acces restrictionat pentru model
 
                 elif code == 403:
 
                     break
 
-                # Alte erori, inclusiv de conexiune.
+                # Alte erori, inclusiv de conexiune
 
                 else:
 
@@ -523,7 +521,7 @@ async def reply(history, mood, stats):
                 messages
             )
 
-            # Eliminam prefixele inutile.
+            # Eliminam prefixele inutile
 
             for prefix in (
 
@@ -640,9 +638,7 @@ async def test():
 
     mood = "happy"
 
-    print("\n==============================")
-    print("     FLAPPY FROG - GROQ AI")
-    print("==============================")
+    print("FLAPPY FROG - GROQ AI")
 
     print("\nComenzi disponibile:")
 

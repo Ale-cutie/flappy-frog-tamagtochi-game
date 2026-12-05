@@ -1,5 +1,3 @@
-"""Flappy Frog - Desktop Widget."""
-
 import sys
 import time
 import ctypes
@@ -168,8 +166,7 @@ def follow(window):
             if scale <= 0:
                 continue
 
-            # Coordonatele cursorului in SVG.
-
+            
             sx = (
                 x - (w - 440 * scale) / 2
             ) / scale - 20
@@ -179,7 +176,7 @@ def follow(window):
                 - (h - top - 350 * scale) / 2
             ) / scale + 65
 
-            # Miscarea ochilor.
+            # Miscarea ochilor
 
             dx = max(
                 -1,
@@ -191,7 +188,7 @@ def follow(window):
                 min(1, (sy - 180) / 180)
             )
 
-            # Detectarea mangaierii.
+            # Detectarea mangaierii
 
             inside = int(
                 ((sx - 200) / 115) ** 2

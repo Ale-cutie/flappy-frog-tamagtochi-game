@@ -1,2 +1,4 @@
 nicegui>=3.0
-anthropic
+groq
+python-dotenv
+pywebview

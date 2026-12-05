@@ -1,5 +1,3 @@
-"""Flappy Frog – pet virtual în cameră, 100% Python (NiceGUI)."""
-
 import importlib.util
 import json
 import math
@@ -876,8 +874,7 @@ def widget_svg(size, dx, dy, petting):
         400
     ).strip()
 
-    # Eliminarea SVG-ului exterior.
-    # Pastram doar continutul desenului.
+    # Eliminarea SVG-ului exterior
 
     f = f[
         f.index(">") + 1:
@@ -921,7 +918,7 @@ def widget_svg(size, dx, dy, petting):
             '</g>'
         )
 
-    # SVG adaptabil la dimensiunea widgetului.
+    # SVG adaptabil la dimensiunea widgetului
 
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" '
